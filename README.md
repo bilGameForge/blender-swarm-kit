@@ -1,16 +1,18 @@
 # blender-swarm-kit
 
-Reusable, standalone 3D-reconstruction, interactive Blender 5.0+ GUI automation, mesh QA, WebGL STL inspection, and Collapsible Live Gantt Swarm Tracker toolkit — extracted from [Operation Dumb Bunny](https://github.com/bsommers/dumb-bunny) for easy assimilation into any repository.
+> **Bootstrap first.** Before using Game Factory tools in any game, read the [Game Factory Handbook](https://github.com/bilGameForge/game-factory-handbook#readme) and its [agent instructions](https://github.com/bilGameForge/game-factory-handbook/blob/main/AGENTS.md). Use its catalog to select tools, then follow the local setup instructions.
 
 <!-- game-skills:start -->
 ## Game skills: everything stays coordinated
 
-This applies to people and AI agents alike. Skills for this game factory live in [game-skills](https://github.com/bsommers/game-skills). Planned skills: `blender-live-session` and `mesh-and-print-qa`.
+This applies to people and AI agents alike. Skills for this game factory live in [game-skills](https://github.com/bilGameForge/game-skills). Planned skills: `blender-live-session` and `mesh-and-print-qa`.
 
-When you change a command, flag, format, paid behaviour or workflow here, update the skills that describe it in [game-skills](https://github.com/bsommers/game-skills) and this repo's [handbook](https://github.com/bsommers/game-factory-handbook) page in the same working session. If you cannot, write "game-skills update needed" or "Handbook update needed" in your pull request or checkpoint.
+When you change a command, flag, format, paid behaviour or workflow here, update the skills that describe it in [game-skills](https://github.com/bilGameForge/game-skills) and this repo's [handbook](https://github.com/bilGameForge/game-factory-handbook) page in the same working session. If you cannot, write "game-skills update needed" or "Handbook update needed" in your pull request or checkpoint.
 
-Check the [skill catalog](https://github.com/bsommers/game-skills/blob/HEAD/docs/CATALOG.md) before writing a new skill. New game skills go in game-skills, not here.
+Check the [skill catalog](https://github.com/bilGameForge/game-skills/blob/HEAD/docs/CATALOG.md) before writing a new skill. New game skills go in game-skills, not here.
 <!-- game-skills:end -->
+
+Reusable, standalone 3D-reconstruction, interactive Blender 5.0+ GUI automation, mesh QA, WebGL STL inspection, and Collapsible Live Gantt Swarm Tracker toolkit — extracted from [Operation Dumb Bunny](https://github.com/bsommers/dumb-bunny) for easy assimilation into any repository.
 
 ## Modules
 
@@ -60,6 +62,10 @@ python3 ~/src/tools/blender-swarm-kit/mesh_qa/stl_verify.py \
 
 ### 4. Run Tests
 ```bash
+# With uv, install mesh dependencies in an isolated environment
+uv run --isolated --python 3.13 --with numpy --with scipy --with pillow python -m unittest discover -s tests -v
+
+# Or use an environment with numpy, scipy and Pillow installed
 python3 -m unittest discover -s tests -v
 ```
 
