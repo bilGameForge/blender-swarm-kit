@@ -52,6 +52,10 @@ python3 ~/src/tools/blender-swarm-kit/mesh_qa/stl_verify.py \
 
 ### 4. Run Tests
 ```bash
+# With uv, install mesh dependencies in an isolated environment
+uv run --isolated --python 3.13 --with numpy --with scipy --with pillow python -m unittest discover -s tests -v
+
+# Or use an environment with numpy, scipy and Pillow installed
 python3 -m unittest discover -s tests -v
 ```
 
