@@ -1,5 +1,7 @@
 # blender-swarm-kit
 
+> **Bootstrap first.** Before using Game Factory tools in any game, read the [Game Factory Handbook](https://github.com/bilGameForge/game-factory-handbook#readme) and its [agent instructions](https://github.com/bilGameForge/game-factory-handbook/blob/main/AGENTS.md). Use its catalog to select tools, then follow the local setup instructions.
+
 Reusable, standalone 3D-reconstruction, interactive Blender 5.0+ GUI automation, mesh QA, WebGL STL inspection, and Collapsible Live Gantt Swarm Tracker toolkit — extracted from [Operation Dumb Bunny](https://github.com/bsommers/dumb-bunny) for easy assimilation into any repository.
 
 ## Modules
