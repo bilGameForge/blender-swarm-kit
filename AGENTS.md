@@ -3,7 +3,7 @@
 
 Use the [handbook bootstrap](https://github.com/bsommers/game-factory-handbook/tree/HEAD/bootstrap) to find related tools.
 From the workspace containing both checkouts, run
-`python3 game-factory-handbook/bootstrap/bootstrap.py status --repo blender-swarm-kit`.
+`node game-factory-handbook/scripts/bootstrap.mjs status --repo blender-swarm-kit`.
 Run the commands below inside `blender-swarm-kit`. Preserve local project instructions.
 
 ### Inspect optional 3D assets
