@@ -82,7 +82,7 @@ Apache License 2.0 — see [LICENSE](LICENSE).
 <!-- game-factory-handbook:start -->
 ## Game toolchain
 
-Use the [handbook bootstrap](https://github.com/bilGameForge/game-factory-handbook/tree/docs/game-bootstrap/bootstrap) to find related tools.
+Use the [handbook bootstrap](https://github.com/bilGameForge/game-factory-handbook/tree/main/bootstrap) to find related tools.
 From the workspace containing both checkouts, run
 `node game-factory-handbook/scripts/bootstrap.mjs status --repo blender-swarm-kit`.
 Run the commands below inside `blender-swarm-kit`. Preserve local project instructions.
